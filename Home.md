@@ -4,4 +4,4 @@ You can build Beth and dependent projects on Windows after setting up a POSIX en
    * You might need to explicitly select the development package:
       * In Cygwin-Setup: Select View `Category`
       * Locate package `Devel` and switch from `Default` to `Install`
-   * After cygwin-installation completed successfully, you can build beth and dependent projects in a cygwin-terminal.
+   * After installation completed successfully, you can build beth and dependent projects in a cygwin-terminal.
